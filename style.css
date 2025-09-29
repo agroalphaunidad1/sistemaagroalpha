@@ -1,0 +1,55 @@
+/* Agregar esto al CSS existente */
+.login-container {
+    /* Tus estilos existentes... */
+    margin-bottom: 80px; /* Espacio para el footer */
+}
+
+/* Asegurar que el modal del footer tenga los mismos estilos */
+#helpModalFooter {
+    display: none;
+}
+
+#helpModalFooter .modal-content {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    position: relative;
+    animation: slideIn 0.3s;
+}
+
+#helpModalFooter .close-modal {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--text-light);
+    transition: color 0.3s;
+}
+
+#helpModalFooter .close-modal:hover {
+    color: var(--error-color);
+}
+
+#helpModalFooter .modal-title {
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#helpModalFooter .modal-text {
+    margin-bottom: 25px;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+#helpModalFooter .contact-info {
+    background-color: var(--light-gray);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
